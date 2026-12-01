@@ -14,7 +14,7 @@ I’m deeply focused on **architecture, performance, clean code, and business-dr
 
 <p align="left">
   <a href="https://github.com/marceloalejandrogomescarrasco">
-    <img src="https://img.shields.io/badge/GitHub-marceloalejandrogomescarrasco-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-marceloalejandrogomescarrasco-hash-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="https://instagram.com/marcelo_alejandro28">
     <img src="https://img.shields.io/badge/Instagram-@marcelo_alejandro28-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
