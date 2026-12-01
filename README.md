@@ -19,13 +19,6 @@ I’m deeply focused on **architecture, performance, clean code, and business-dr
   <a href="https://instagram.com/marcelo_alejandro28">
     <img src="https://img.shields.io/badge/Instagram-@marcelo_alejandro28-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
- <!--> <a href="https://www.tiktok.com/@oreidosites">
-    <img src="https://img.shields.io/badge/TikTok-@OREIDOSITES-000000?style=for-the-badge&logo=tiktok" />
-  </a>
-  <a href="https://www.youtube.com/@oreidosites">
-    <img src="https://img.shields.io/badge/YouTube-O%20REI%20DO%20SITES-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-</p>-->
 
 ---
 
