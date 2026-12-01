@@ -66,7 +66,7 @@ I’m deeply focused on **architecture, performance, clean code, and business-dr
 
 ---
 
-## 📊 GitHub Stats
+<!--## 📊 GitHub Stats
 
 <p align="left">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=marceloalejandrogomescarrasco&show_icons=true&theme=tokyonight&count_private=true" />
@@ -75,7 +75,7 @@ I’m deeply focused on **architecture, performance, clean code, and business-dr
 
 ---
 
-<!--## 🚀 Philosophy
+## 🚀 Philosophy
 
 > _"Code is not just about solving problems.  
 > It's about building solutions that scale, last, and generate real value."_
